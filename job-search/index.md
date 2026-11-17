@@ -35,3 +35,4 @@
 - [two-chairs-client-outreach-specialist.md](satelites/two-chairs-client-outreach-specialist.md) + two-chairs-cover-letter.md + PDFs — Two Chairs Client Outreach Specialist (2026-11-11)
 - [included-health-virtual-care-advocate.md](satelites/included-health-virtual-care-advocate.md) + included-health-cover-letter.md + PDFs — Included Health Virtual Care Advocate (2026-11-11)
 - [ophelia-patient-engagement-specialist.md](satelites/ophelia-patient-engagement-specialist.md) + Diogo-Barbosa-Resume-Ophelia.pdf — Ophelia Patient Engagement Specialist + ophelia-cover-letter.md / Diogo-Barbosa-Cover-Letter-Ophelia.pdf (draft, Di to review) (2026-11-11)
+- [elevate-teams-virtual-assistant.md](satelites/elevate-teams-virtual-assistant.md) + Diogo-Barbosa-Resume-Elevate-Teams.pdf — Elevate Teams Virtual Assistant (LATAM remote, 2026-11-17)
