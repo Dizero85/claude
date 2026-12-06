@@ -38,6 +38,8 @@ Job ended at MedicaidSoft (Oct 2026). Back to active search — updating LinkedI
 
 ## Rules of operation
 
+- Email on all resumes/cover letters: **diogoaugustobarbosa@gmail.com** (Di's choice, 2026-12-06)
+
 - Remote-only positions ONLY
 - No in-person or hybrid suggestions
 

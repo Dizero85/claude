@@ -5,6 +5,13 @@
 
 ---
 
+## 2026-12-06 — Email switched everywhere
+
+- All resumes, cover letters and LinkedIn drafts now use diogoaugustobarbosa@gmail.com; all 13 PDFs rebuilt
+- Added Builder Accelerator CSM, Influx, Winona, Elevate Teams applications
+
+---
+
 ## 2026-11-11 — Verified job leads
 
 - Allowed job sites in MeuOs environment (Di approved); checked company job boards directly

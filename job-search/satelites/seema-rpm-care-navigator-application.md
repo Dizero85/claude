@@ -7,7 +7,7 @@
 ## Resume (tailored)
 
 **DIOGO BARBOSA**
-Belo Horizonte, Brazil (U.S. Citizen) | +55 31 99800-7273 | diogobarbosa85@gmail.com
+Belo Horizonte, Brazil (U.S. Citizen) | +55 31 99800-7273 | diogoaugustobarbosa@gmail.com
 LinkedIn: linkedin.com/in/diogobarbosahealth | Trilingual: English, Portuguese, Spanish
 
 ---
@@ -86,7 +86,7 @@ Thank you for your time — I'd welcome the chance to talk.
 
 Best regards,
 Diogo Barbosa
-+55 31 99800-7273 | diogobarbosa85@gmail.com
++55 31 99800-7273 | diogoaugustobarbosa@gmail.com
 linkedin.com/in/diogobarbosahealth
 
 ---

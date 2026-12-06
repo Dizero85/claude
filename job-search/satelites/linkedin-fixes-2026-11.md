@@ -131,3 +131,8 @@ Wording for HIPAA on LinkedIn: **"HIPAA Compliance Training"** with the employer
 **Fixed ✅:** Headline restored · Top skills now Bilingual Communications, Patient Navigation, Care Coordination
 **Changed:** Denver Health end date Dec 2023 → **Dec 2022** (removes overlap with Activate Care Jan 2023). ⚠️ Must be the REAL date — resumes say 2012–2023. Confirm with Di; if Dec 2022 is true, update all resumes to 2012–2022.
 **Still open:** About (June version, no line breaks, no Medicaid) · Activate Care not marked Remote · CHW certificate · two profiles/email · Skills section (not visible in PDF export)
+
+---
+
+## Update 2026-12-06 — email decision
+Di chose **diogoaugustobarbosa@gmail.com** as the email for everything (matches LinkedIn contact info). All resumes and cover letters switched. On LinkedIn, change the last line of the About section to this email too. Item #4 above (switch to diogobarbosa85) no longer applies.

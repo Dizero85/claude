@@ -1,5 +1,5 @@
 Diogo Barbosa
-Belo Horizonte, Brazil (U.S. Citizen) | +55 31 99800-7273 | diogobarbosa85@gmail.com
+Belo Horizonte, Brazil (U.S. Citizen) | +55 31 99800-7273 | diogoaugustobarbosa@gmail.com
 linkedin.com/in/diogobarbosahealth
 
 November 11, 2026

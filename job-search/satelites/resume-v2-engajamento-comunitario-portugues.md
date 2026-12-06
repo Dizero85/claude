@@ -1,6 +1,6 @@
 # Diogo Barbosa — Currículo v2 (Engajamento Comunitário / Consultor Cultural)
 
-Belo Horizonte, Brasil (Cidadão Americano) | +55 31 99800-7273 | diogobarbosa85@gmail.com
+Belo Horizonte, Brasil (Cidadão Americano) | +55 31 99800-7273 | diogoaugustobarbosa@gmail.com
 LinkedIn: linkedin.com/in/diogobarbosahealth
 Trilíngue: Inglês, Português e Espanhol
 
