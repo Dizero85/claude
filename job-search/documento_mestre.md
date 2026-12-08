@@ -2,7 +2,7 @@
 
 > Living document: scope, status, pending items, decisions.
 > Update throughout sessions. The agent reads this BEFORE working.
-> Last updated: 2026-06-09
+> Last updated: 2026-12-08
 
 ---
 
@@ -50,6 +50,16 @@ Exploration phase — clarifying options (stay in Brazil, NYC, or other US remot
 ## Important Decisions
 
 *(format: **DD/MM/YYYY** — Decision — Reason)*
+
+- **08/12/2026** — Di confirmed he is living in Brazil — search focuses on remote roles open to Brazil residents (most US remote healthcare roles require US residence).
+
+## Leads (08/12/2026)
+
+- Assist World — Trilingual Patient Coordinator (EN/ES/PT), 100% remote, open to Brazil — https://jobs.lever.co/assist-world/5e0b9468-39f1-4cd8-b321-22f3ff5e0bb9
+- Cross Border Talents — Portuguese Healthcare Support Specialist (remote) — https://www.careers-page.com/cross-border-talents-77/job/X996WX4R/apply
+- Multilingual Interpreting Services — Portuguese medical interpreter, remote, paid USD — ask if they accept Brazil-based contractors
+- Winning Assistants / Entrepreneur Cooperative — bilingual patient roles, Brazil remote (postings ~5 months old)
+- Typical pay for LatAm remote patient-support roles: ~US$800–1,000/month — low for Di's seniority
 
 ## Next Steps
 
