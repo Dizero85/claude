@@ -39,3 +39,4 @@
 - [winona-patient-care-representative.md](satelites/winona-patient-care-representative.md) + Diogo-Barbosa-Resume-Winona.pdf — Winona Patient Care Representative (global remote, 2026-11-30)
 - [influx-customer-service-agent.md](satelites/influx-customer-service-agent.md) + Diogo-Barbosa-Resume-Influx.pdf — Influx Customer Service Agent (Brazil remote, 2026-11-30)
 - [builder-accelerator-csm.md](satelites/builder-accelerator-csm.md) + Diogo-Barbosa-Resume-Builder-Accelerator.pdf — Builder Accelerator CSM (hybrid BH, USD, 2026-12-06)
+- [hyperstay-chief-of-staff.md](satelites/hyperstay-chief-of-staff.md) + Diogo-Barbosa-Resume-HyperStay.pdf — HyperStay Chief of Staff (remote, Brazil, USD, 2026-12-08)
