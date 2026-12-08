@@ -5,6 +5,13 @@
 
 ---
 
+## 2026-12-08 — December job sweep
+
+- Scanned ~200 company boards + Remote Rocketship; created satelites/job-leads-2026-12.md
+- Pager Health, Included Health, Two Chairs Client Outreach, Aledade now closed; Ophelia still open
+
+---
+
 ## 2026-12-06 — Email switched everywhere
 
 - All resumes, cover letters and LinkedIn drafts now use diogoaugustobarbosa@gmail.com; all 13 PDFs rebuilt

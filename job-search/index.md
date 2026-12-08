@@ -42,3 +42,4 @@
 - [hyperstay-chief-of-staff.md](satelites/hyperstay-chief-of-staff.md) + Diogo-Barbosa-Resume-HyperStay.pdf — HyperStay Chief of Staff (remote, Brazil, USD, 2026-12-08)
 - [sao-lucas-analista-relacionamento-medico.md](satelites/sao-lucas-analista-relacionamento-medico.md) + Diogo-Barbosa-Curriculo-Sao-Lucas.pdf — São Lucas/Santa Casa BH Analista de Relacionamento Médico (presencial BH, PT, 2026-12-08)
 - [playlist-classpass-customer-support.md](satelites/playlist-classpass-customer-support.md) + Diogo-Barbosa-Resume-ClassPass.pdf — Playlist/ClassPass Customer Support Associate (Brazil remote, 2026-12-08)
+- [job-leads-2026-12.md](satelites/job-leads-2026-12.md) — December recruiter sweep: verified-open + Brazil/LatAm leads; status of applied jobs (2026-12-08)
