@@ -30,7 +30,7 @@ Operations-minded generalist with 13+ years keeping complex, high-stakes work ru
 
 - **Operations:** Running day-to-day workflows end to end, follow-through, keeping many moving parts on track
 - **Process Building:** Turning repeated work into clear workflows and SOPs; spotting and fixing gaps
-- **Coordination:** Working with internal teams, outside partners, and vendors-style contacts; clear handoffs
+- **Coordination:** Working with internal teams and outside partners; clear handoffs and follow-up
 - **People:** Training and mentoring new staff, assigning daily coverage based on demand
 - **AI & Tools:** Claude, ChatGPT, Zoho (CRM), Epic, Google Workspace, Microsoft Office — quick to teach myself new tools
 - **Communication:** Clear, short, warm writing; English, Portuguese, Spanish
