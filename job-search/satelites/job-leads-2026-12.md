@@ -13,7 +13,8 @@
 | Included Health — Virtual Care Advocate | ❌ closed |
 | Two Chairs — Client Outreach Specialist | ❌ closed (new Care Coordinator role below) |
 | Aledade — Clinical Outreach Specialist | ❌ closed |
-| Playlist/ClassPass — Customer Support Associate (Brazil) | 🔎 listed Dec 7 |
+| Playlist/ClassPass — Customer Support Associate (Brazil) | ✅ open (verified on Ashby) |
+| Winona — Patient Care Representative | ✅ open — lists **Brazil (Remote)** explicitly |
 
 ---
 
@@ -21,8 +22,9 @@
 
 | # | Job | Company | Fit | Link |
 |---|---|---|---|---|
-| 1 | Customer Support Associate (Brazil, remote) | Playlist / ClassPass | Strong — resume ready | 🔎 https://jobs.ashbyhq.com/ff9aed0a-282f-436c-9e4b-9dfb235f822c/e02b8c04-9622-4837-b4d3-1150fab3447e |
-| 2 | Customer Support Representative (LatAm) · Dec 5 | WeTravel (travel payments) | Good — CX, English | 🔎 https://jobs.ashbyhq.com/wetravel/30551f02-2e26-49e3-b587-a35d023e9d28 |
+| 1 | Customer Support Associate (Brazil, remote) | Playlist / ClassPass | Strong — resume ready | ✅ https://jobs.ashbyhq.com/ff9aed0a-282f-436c-9e4b-9dfb235f822c/e02b8c04-9622-4837-b4d3-1150fab3447e |
+| 2 | Customer Support Representative (LatAm) — 2 openings: Sat–Wed (US$21–23k/yr) or Fri–Tue weekends + overnight (US$24k/yr) · Dec 4 | WeTravel (travel payments) | Good — needs Spanish + C1 English; B2B contractor paid in USD; must have legal right to work in a LatAm country; wants bug-investigation experience (gap) | ✅ Sat–Wed: https://jobs.ashbyhq.com/wetravel/ec206150-a1eb-4825-bed8-89bc23acb0d0 · Fri–Tue: https://jobs.ashbyhq.com/wetravel/30551f02-2e26-49e3-b587-a35d023e9d28 |
+| 2b | Customer Success Manager (Americas, incl. Brazil) | Oyster (global HR/payroll platform) | Medium — B2B customer success | ✅ https://jobs.ashbyhq.com/oyster/65e78677-d98f-4dd7-ba5c-166dbb677c61 |
 | 3 | Customer Support Specialist, Spanish Speaker (Brazil, 5am shift) · Dec 1 | Wise | Good — Spanish CX; early shift | 🔎 https://jobs.smartrecruiters.com/wise/744000164542649-customer-support-specialist-spanish-speaker-5-am-shift- |
 | 4 | Client Happiness Coordinator – Legal Client Success (Brazil) · Dec 1 | Job Duck | Medium — client care, U.S. law firm | 🔎 https://flywheel.wd5.myworkdayjobs.com/job_duck_careers/job/remote/v103---client-happiness-coordinator---legal-client-success-i--estate-planning---probate-law-_r-103846 |
 | 5 | Healthcare Virtual Assistant (Brazil) · Oct 30 | Janie | Strong — healthcare admin | 🔎 https://jobs.gem.com/janie/am9icG9zdDoNQwGqpoB17NdX9z4KV865 |
