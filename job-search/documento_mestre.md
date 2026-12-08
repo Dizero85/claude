@@ -60,6 +60,7 @@ Exploration phase — clarifying options (stay in Brazil, NYC, or other US remot
 - Multilingual Interpreting Services — Portuguese medical interpreter, remote, paid USD — ask if they accept Brazil-based contractors
 - Winning Assistants / Entrepreneur Cooperative — bilingual patient roles, Brazil remote (postings ~5 months old)
 - **Personal Care Coordinator (logichm.com)** — remote contract, CCM/PCM/RPM/RTM/APCM/TCM/BHI/CHI/PIN programs; strong fit (CHI/PIN = CHW/navigator services). Tailored resume + cover letter in `satelites/logichm-*`. Ask: can they hire someone in Brazil? pay? hours?
+- **Syneos Health — Clinical Operations Specialist (Brazil, remote)** — talent pipeline (not live yet); CTA-type admin role, path to CRA. Tailored resume in `satelites/syneos-*`. Suggest free GCP course.
 - Typical pay for LatAm remote patient-support roles: ~US$800–1,000/month — low for Di's seniority
 
 ## Next Steps
