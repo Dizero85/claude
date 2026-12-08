@@ -4,6 +4,10 @@
 
 ---
 
+## 2026-12-08 — Error guide extended
+
+- `erros-de-brasileiros.md` expanded from 4 to 9 sections (5 → 12 PDF pages): Big 14 pronunciation, spelling-trap words, ~55 false friends, more translated sentences, prepositions, confusing verb pairs, fake anglicisms, travel traps, more cultural habits
+
 ## 2026-11-12 — Books laid out as designed pages
 
 - Each book has a designed cover; each week opens on its own page with a colored banner (by phase)
