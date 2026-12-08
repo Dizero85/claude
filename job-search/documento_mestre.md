@@ -59,6 +59,7 @@ Exploration phase — clarifying options (stay in Brazil, NYC, or other US remot
 - Cross Border Talents — Portuguese Healthcare Support Specialist (remote) — https://www.careers-page.com/cross-border-talents-77/job/X996WX4R/apply
 - Multilingual Interpreting Services — Portuguese medical interpreter, remote, paid USD — ask if they accept Brazil-based contractors
 - Winning Assistants / Entrepreneur Cooperative — bilingual patient roles, Brazil remote (postings ~5 months old)
+- **Personal Care Coordinator (logichm.com)** — remote contract, CCM/PCM/RPM/RTM/APCM/TCM/BHI/CHI/PIN programs; strong fit (CHI/PIN = CHW/navigator services). Tailored resume + cover letter in `satelites/logichm-*`. Ask: can they hire someone in Brazil? pay? hours?
 - Typical pay for LatAm remote patient-support roles: ~US$800–1,000/month — low for Di's seniority
 
 ## Next Steps
