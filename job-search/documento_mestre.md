@@ -45,6 +45,7 @@ Job ended at MedicaidSoft (Oct 2026). Back to active search — updating LinkedI
 
 ## Open Pending Items
 
+- [ ] Influx: complete 3 assessments (written test + Big Five + cognitive) within 24h of email sent 2026-12-10 7:19 PM
 - [ ] Publish satelites/linkedin-update-2026-10.md on LinkedIn
 - [x] Add MedicaidSoft entry to resumes (v1 + v2, EN + PT) — with Zoho + AI tools
 - [x] Confirm AI tools + Zoho details for resume-v3-customer-experience.md (ChatGPT, Claude, Zoho — at MedicaidSoft)

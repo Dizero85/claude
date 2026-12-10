@@ -46,3 +46,4 @@
 - [sphere-rocket-patient-coordinator-va.md](satelites/sphere-rocket-patient-coordinator-va.md) + Diogo-Barbosa-Resume-Sphere-Rocket.pdf — Sphere Rocket VA Patient Coordinator (Brazil remote, 2026-12-09)
 - Diogo-Barbosa-Resume-BH-Complete-Solutions.pdf — PDF of BH Complete Solutions resume (2026-12-09)
 - [dubai-business-setup-cold-caller.md](satelites/dubai-business-setup-cold-caller.md) + Diogo-Barbosa-Resume-Cold-Caller.pdf — Dubai business-setup cold caller, backup (2026-12-09)
+- [influx-assessment-practice.md](satelites/influx-assessment-practice.md) — Influx assessment practice: answer formula, 7 scenarios, cognitive warm-up, morning plan (2026-12-10)
