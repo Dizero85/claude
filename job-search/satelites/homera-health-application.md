@@ -7,7 +7,7 @@
 ## Resume Section — Leadership & Operations
 
 **Denver Health – Denver, CO**
-Senior Care Navigator / Clinical Operations Lead | 2012 – 2023
+Senior Care Navigator / Clinical Operations Lead | 2012 – 2022
 
 - Led onboarding and ongoing training of junior navigators on clinical workflows, documentation standards, and culturally competent communication
 - Served as primary point of escalation for complex patient cases — resolved high-stakes situations with empathy and professionalism under time pressure
@@ -21,7 +21,7 @@ Senior Care Navigator / Clinical Operations Lead | 2012 – 2023
 ## Cover Letter
 
 Diogo Barbosa
-diogobarbosa85@gmail.com | +55 31 99800-7273
+diogoaugustobarbosa@gmail.com | +55 31 99800-7273
 linkedin.com/in/diogobarbosahealth
 
 2026-06-10
@@ -43,7 +43,7 @@ Thank you for your time and consideration.
 
 Sincerely,
 Diogo Barbosa
-diogobarbosa85@gmail.com | +55 31 99800-7273
+diogoaugustobarbosa@gmail.com | +55 31 99800-7273
 linkedin.com/in/diogobarbosahealth
 
 ---
