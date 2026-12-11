@@ -10,7 +10,7 @@
 |---|---|
 | Ophelia — Patient Engagement Specialist | ✅ still open |
 | Pager Health — Bilingual Care Coordinator | ❌ closed |
-| Included Health — Virtual Care Advocate | ❌ closed |
+| Included Health — Virtual Care Advocate | ❌ January cohort closed → ✅ **February cohort open** (Dec 9): https://jobs.lever.co/includedhealth/c4e692c0-d576-4aa5-a4b6-55185d0ca955 — resume + cover letter updated |
 | Two Chairs — Client Outreach Specialist | ❌ closed (new Care Coordinator role below) |
 | Aledade — Clinical Outreach Specialist | ❌ closed |
 | Playlist/ClassPass — Customer Support Associate (Brazil) | ✅ open (verified on Ashby) |
@@ -58,3 +58,11 @@ Live today, but listed for Colombia, Central America, Ecuador, Bolivia, Peru —
 - Oscar bilingual roles — clinical licenses (NP, MD, MA).
 - Gympass/Wellhub, Figma — hybrid São Paulo.
 - Peru/Colombia Spanish call centers — local-only.
+
+---
+
+## Update 2026-12-11 (remote only)
+- ✅ NEW: Included Health — Virtual Care Advocate, Tier 1 (February cohort) — Remote, contractor, $21/hr, start Feb 1 — https://jobs.lever.co/includedhealth/c4e692c0-d576-4aa5-a4b6-55185d0ca955
+- Still open: Winona, ClassPass, WeTravel (2), Oyster
+- Not remote (skipped): Gympass/Wellhub BH hybrid account roles
+- Other new remote listings checked: poker support, SEO/SaaS CSM, Colombia-only — not a fit

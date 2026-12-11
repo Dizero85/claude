@@ -1,6 +1,6 @@
-# Included Health — Virtual Care Advocate, Tier 1 (January Cohort) — Application
-> Date: 2026-11-11 | Verified open on Included Health's job board (posted 2026-10-02) | https://jobs.lever.co/includedhealth/cb2f7fbe-ae60-44c1-ba44-1f1e117532ac
-> Contractor · Remote · $21/hr · start Jan 11 · phone-heavy (CXone) · tools: Care App, Athena, Hub, CXone
+# Included Health — Virtual Care Advocate, Tier 1 (February Cohort) — Application
+> Date: 2026-11-11 | Verified open on Included Health's job board (posted 2026-10-02) | https://jobs.lever.co/includedhealth/c4e692c0-d576-4aa5-a4b6-55185d0ca955 (February cohort, start 2/1; January posting closed)
+> Contractor · Remote · $21/hr · start Feb 1 · phone-heavy (CXone) · tools: Care App, Athena, Hub, CXone
 
 ---
 
@@ -33,7 +33,7 @@ Trilingual: English, Spanish, Portuguese
 
 ### Professional Summary
 
-Member and patient advocate with 13+ years of healthcare support and care navigation in the U.S. — fully remote since 2023. Experienced as a first point of contact by phone and digital channels: understanding the need, resolving it at first touch when possible, and escalating to the right team with clear, complete case notes when not. Strong in eligibility questions, scheduling and referral follow-up, de-escalation, and accurate documentation across multiple systems (Epic EHR, Zoho, CRM platforms, Google apps). Follows SOPs carefully — and has written them. Available to start January 11.
+Member and patient advocate with 13+ years of healthcare support and care navigation in the U.S. — fully remote since 2023. Experienced as a first point of contact by phone and digital channels: understanding the need, resolving it at first touch when possible, and escalating to the right team with clear, complete case notes when not. Strong in eligibility questions, scheduling and referral follow-up, de-escalation, and accurate documentation across multiple systems (Epic EHR, Zoho, CRM platforms, Google apps). Follows SOPs carefully — and has written them. Available to start February 1.
 
 ---
 
