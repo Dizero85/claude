@@ -49,3 +49,4 @@
 - [influx-assessment-practice.md](satelites/influx-assessment-practice.md) — Influx assessment practice: answer formula, 7 scenarios, cognitive warm-up, morning plan (2026-12-10)
 - [jobgether-patient-care-specialist-mental-health.md](satelites/jobgether-patient-care-specialist-mental-health.md) + Diogo-Barbosa-Resume-Patient-Care-Specialist-Jobgether.pdf — Patient Care Specialist, mental health (Brazil remote, USD 1,400–1,700, 2026-12-17)
 - [tools/](tools/) — scripts to build resume/cover-letter PDFs (mkpdf.py, cover.py, pdf.js)
+- [applications-tracker.md](satelites/applications-tracker.md) — where Di applied, status, next step (2026-12-17)
