@@ -50,3 +50,4 @@
 - [jobgether-patient-care-specialist-mental-health.md](satelites/jobgether-patient-care-specialist-mental-health.md) + Diogo-Barbosa-Resume-Patient-Care-Specialist-Jobgether.pdf — Patient Care Specialist, mental health (Brazil remote, USD 1,400–1,700, 2026-12-17)
 - [tools/](tools/) — scripts to build resume/cover-letter PDFs (mkpdf.py, cover.py, pdf.js)
 - [applications-tracker.md](satelites/applications-tracker.md) — where Di applied, status, next step (2026-12-17)
+- [tmkt-agente-fidelizacao.md](satelites/tmkt-agente-fidelizacao.md) + Diogo-Barbosa-Curriculo-Tmkt.pdf — Tmkt Agente de Fidelização, home office 5h/dia, PT (2026-12-17)
