@@ -22,4 +22,4 @@ I specialize in connecting people to resources, navigating complex systems, and 
 **Keywords:** Community Health Worker | Patient Navigator | Cultural Liaison | Bilingual Outreach | SDOH | Care Coordination | Community Engagement | Health Equity | Epic EHR | Remote | Trilingual | Latino Outreach | Brazilian Portuguese
 
 📍 U.S. Citizen based in Belo Horizonte, Brazil — available for remote roles across U.S. and international time zones
-📩 diogobarbosa85@gmail.com
+📩 diogoaugustobarbosa@gmail.com
