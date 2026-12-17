@@ -47,3 +47,5 @@
 - Diogo-Barbosa-Resume-BH-Complete-Solutions.pdf — PDF of BH Complete Solutions resume (2026-12-09)
 - [dubai-business-setup-cold-caller.md](satelites/dubai-business-setup-cold-caller.md) + Diogo-Barbosa-Resume-Cold-Caller.pdf — Dubai business-setup cold caller, backup (2026-12-09)
 - [influx-assessment-practice.md](satelites/influx-assessment-practice.md) — Influx assessment practice: answer formula, 7 scenarios, cognitive warm-up, morning plan (2026-12-10)
+- [jobgether-patient-care-specialist-mental-health.md](satelites/jobgether-patient-care-specialist-mental-health.md) + Diogo-Barbosa-Resume-Patient-Care-Specialist-Jobgether.pdf — Patient Care Specialist, mental health (Brazil remote, USD 1,400–1,700, 2026-12-17)
+- [tools/](tools/) — scripts to build resume/cover-letter PDFs (mkpdf.py, cover.py, pdf.js)
